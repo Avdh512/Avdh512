@@ -25,7 +25,7 @@
     <text x="304" y="228" text-anchor="middle">SVG · PNG · JSON</text>
   </g>
 
-  <text x="1032" y="270" text-anchor="end" font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#F5E9C9">OPEN THE ATELIER →</text>
+  <text x="40" y="274" font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#F5E9C9">OPEN THE ATELIER →</text>
 
   <!-- traced Fuji -->
   <circle cx="978" cy="98" r="30" fill="#D12A22"/>
