@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1072 132" width="1072" height="132" role="img" aria-labelledby="snakeTitle">
+  <title id="snakeTitle">The snake eats the graph — one square per commit. It is not sorry.</title>
+  <rect x="1.5" y="1.5" width="1069" height="129" rx="16" fill="#161616" stroke="#161616" stroke-width="3"/>
+
+  <text x="40" y="62" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="34" font-weight="700" letter-spacing="0.5" fill="#FBF3DC">THE SNAKE EATS THE GRAPH</text>
+  <text x="41" y="94" font-family="Lexend, Verdana, sans-serif" font-size="16" fill="#B9B3A4">One square per commit. It is not sorry.</text>
+
+  <!-- food squares -->
+  <g>
+    <rect x="1024" y="38" width="16" height="16" rx="2" fill="#EBE5D2"/>
+    <rect x="1046" y="38" width="16" height="16" rx="2" fill="#FBEA5A"/>
+    <rect x="1024" y="60" width="16" height="16" rx="2" fill="#FBEA5A"/>
+    <rect x="1046" y="60" width="16" height="16" rx="2" fill="#E3C93F"/>
+    <rect x="1024" y="82" width="16" height="16" rx="2" fill="#EBE5D2"/>
+    <rect x="1046" y="82" width="16" height="16" rx="2" fill="#161616" stroke="#3B3A36" stroke-width="1.5"/>
+  </g>
+
+  <!-- snake -->
+  <path d="M806 74 C 838 34 872 104 906 64 C 924 43 944 45 956 58" fill="none" stroke="#FBEA5A" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="966" cy="62" rx="17" ry="13" fill="#FBEA5A"/>
+  <circle cx="971" cy="57" r="2.6" fill="#161616"/>
+  <path d="M981 61 L 1002 55 M981 64 L 1002 70" fill="none" stroke="#D12A22" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M1002 55 L 1010 52 M1002 70 L 1010 73" fill="none" stroke="#D12A22" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

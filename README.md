@@ -38,6 +38,20 @@
 
 <br>
 
+<div align="center">
+  <img src="assets/snake-strip.svg?v=1" alt="The snake eats the graph — one square per commit. It is not sorry." width="100%">
+</div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Avdh512/Avdh512/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Avdh512/Avdh512/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution snake eating the GitHub contribution graph" src="https://raw.githubusercontent.com/Avdh512/Avdh512/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</p>
+
+<br>
+
 <p align="center">
   <sub>
     Hand-built, local-first, no trackers ·
