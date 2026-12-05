@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1072 300" width="1072" height="300" role="img" aria-labelledby="kisekiTitle">
+  <title id="kisekiTitle">KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON. Vanilla JavaScript, Canvas 2D.</title>
+  <defs>
+    <pattern id="kgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F5E9C9" opacity=".22"/>
+    </pattern>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="1069" height="297" rx="18" fill="#161616" stroke="#161616" stroke-width="3"/>
+  <rect x="620" y="1.5" width="450" height="297" rx="18" fill="url(#kgrid)"/>
+
+  <text x="40" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#E4574C">05</text>
+  <text x="88" y="60" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#B9B3A4">TRACE ATELIER</text>
+
+  <text x="36" y="148" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="62" font-weight="700" letter-spacing="2" fill="#FBF3DC">KISEKI<tspan fill="#D12A22">.</tspan></text>
+
+  <text x="40" y="190" font-family="Lexend, Verdana, sans-serif" font-size="19" fill="#DCD6C6">Drop in an image. Watch a pen plot it live.</text>
+
+  <g font-family="Lexend, Verdana, sans-serif" font-size="12" font-weight="600" fill="#EDE7D7">
+    <rect x="40" y="210" width="88" height="28" rx="14" fill="none" stroke="#6F6A5E" stroke-width="1.6"/>
+    <text x="84" y="228" text-anchor="middle">Canvas 2D</text>
+    <rect x="136" y="210" width="94" height="28" rx="14" fill="none" stroke="#6F6A5E" stroke-width="1.6"/>
+    <text x="183" y="228" text-anchor="middle">Vanilla JS</text>
+    <rect x="238" y="210" width="132" height="28" rx="14" fill="none" stroke="#6F6A5E" stroke-width="1.6"/>
+    <text x="304" y="228" text-anchor="middle">SVG · PNG · JSON</text>
+  </g>
+
+  <text x="1032" y="270" text-anchor="end" font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#F5E9C9">OPEN THE ATELIER →</text>
+
+  <!-- traced Fuji -->
+  <circle cx="978" cy="98" r="30" fill="#D12A22"/>
+  <g fill="none" stroke="#F5E9C9" stroke-width="1.6" stroke-linecap="round">
+    <path d="M676 268 C 750 212 816 156 860 108 C 904 156 970 212 1044 268" opacity=".35"/>
+    <path d="M706 268 C 772 218 826 170 860 132 C 894 170 948 218 1014 268" opacity=".5"/>
+    <path d="M732 268 C 788 228 834 184 860 152 C 886 184 932 228 988 268" opacity=".7"/>
+    <path d="M758 268 C 804 236 840 198 860 172 C 880 198 916 236 962 268" opacity=".9"/>
+  </g>
+  <path d="M790 268 C 822 246 848 214 860 192 C 872 214 898 246 930 268" fill="none" stroke="#E4574C" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M834 142 C 846 154 874 154 886 142" fill="none" stroke="#161616" stroke-width="2" opacity=".55"/>
+
+  <g fill="#F5E9C9" opacity=".85">
+    <circle cx="700" cy="286" r="2"/>
+    <circle cx="724" cy="278" r="2"/>
+    <circle cx="748" cy="284" r="2"/>
+    <circle cx="772" cy="274" r="2"/>
+    <circle cx="948" cy="282" r="2"/>
+    <circle cx="972" cy="276" r="2"/>
+    <circle cx="996" cy="284" r="2"/>
+    <circle cx="1020" cy="272" r="2"/>
+  </g>
+</svg>

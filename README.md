@@ -1,16 +1,47 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/hero.svg" alt="Avdhesh — I build small, careful software: a sketchbook you can draw in, paper games, a handwriting machine, and a garden that grows." width="100%">
+</div>
 
-<!--
-**Avdh512/Avdh512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table cellpadding="6" cellspacing="0">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Avdh512/PikaSketchbook">
+        <img src="assets/card-pika.svg" alt="PikaSketchbook — a private sketchbook with a public reading room. React, Flask, SQLite." width="100%">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Avdh512/games">
+        <img src="assets/card-games.svg" alt="games — two small games: Furious Feathers, a paper slingshot, and Good Boy, a dog in France in 1914." width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Avdh512/NAAC-NeuroFont">
+        <img src="assets/card-neurofont.svg" alt="NAAC-NeuroFont — type homework once, export it as a handwritten A4 page. TypeScript, Canvas, PDF." width="100%">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Avdh512/tulip-typer">
+        <img src="assets/card-tulip.svg" alt="tulip-typer — a typing game where every word you get right grows a flower." width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Avdh512/kiseki">
+        <img src="assets/card-kiseki.svg" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <sub>
+    Hand-built, local-first, no trackers ·
+    <a href="https://github.com/Avdh512?tab=repositories">all repositories</a> ·
+    <a href="https://github.com/Avdh512/Avdh512">this page</a>
+  </sub>
+</p>
