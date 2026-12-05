@@ -2,7 +2,7 @@
   <title id="gamesTitle">games — a games index: Furious Feathers, a paper slingshot, and Good Boy, a dog in France in 1914. JavaScript, Matter.js, Unity.</title>
   <rect x="1.5" y="1.5" width="517" height="337" rx="18" fill="#FDEDE9" stroke="#161616" stroke-width="3"/>
   <text x="28" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#D12A22">02</text>
-  <text x="68" y="60" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#7A7568">GAMES</text>
+  <text x="80" y="64" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#7A7568">GAMES</text>
 
   <!-- slingshot -->
   <g>
