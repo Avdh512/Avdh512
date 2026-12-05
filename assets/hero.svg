@@ -33,7 +33,7 @@
   <!-- sketchbook specimen card -->
   <g transform="rotate(2.5 992 240)">
     <rect x="848" y="66" width="292" height="342" rx="14" fill="#FEFEFE" stroke="#161616" stroke-width="2.5"/>
-    <text x="874" y="104" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2" fill="#7A7568">SPECIMEN No. 4</text>
+    <text x="874" y="104" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2" fill="#7A7568">SPECIMEN No. 5</text>
 
     <!-- tulip -->
     <path d="M986 258 C 981 218 992 190 987 164" stroke="#2D8A3E" stroke-width="5" fill="none" stroke-linecap="round"/>

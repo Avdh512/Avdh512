@@ -1,36 +1,36 @@
 <div align="center">
-  <img src="assets/hero.svg?v=2" alt="Avdhesh — I build small, careful software: a sketchbook you can draw in, paper games, a handwriting machine, and a garden that grows." width="100%">
+  <img src="assets/hero.svg?v=4" alt="Avdhesh — I build small, careful software: a sketchbook you can draw in, paper games, a handwriting machine, and a garden that grows." width="100%">
 </div>
 
 <table cellpadding="6" cellspacing="0">
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/PikaSketchbook">
-        <img src="assets/card-pika.svg?v=2" alt="PikaSketchbook — a private sketchbook with a public reading room. React, Flask, SQLite." width="100%">
+        <img src="assets/card-pika.svg?v=4" alt="PikaSketchbook — a private sketchbook with a public reading room. React, Flask, SQLite." width="100%">
       </a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/games">
-        <img src="assets/card-games.svg?v=2" alt="games — two small games: Furious Feathers, a paper slingshot, and Good Boy, a dog in France in 1914." width="100%">
+        <img src="assets/card-games.svg?v=4" alt="games — two small games: Furious Feathers, a paper slingshot, and Good Boy, a dog in France in 1914." width="100%">
       </a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
       <a href="https://github.com/Avdh512/kiseki">
-        <img src="assets/card-kiseki.svg?v=2" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
+        <img src="assets/card-kiseki.svg?v=4" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/NAAC-NeuroFont">
-        <img src="assets/card-neurofont.svg?v=2" alt="NAAC-NeuroFont — type homework once, export it as a handwritten A4 page. TypeScript, Canvas, PDF." width="100%">
+        <img src="assets/card-neurofont.svg?v=4" alt="NAAC-NeuroFont — type homework once, export it as a handwritten A4 page. TypeScript, Canvas, PDF." width="100%">
       </a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/tulip-typer">
-        <img src="assets/card-tulip.svg?v=2" alt="tulip-typer — a typing game where every word you get right grows a flower." width="100%">
+        <img src="assets/card-tulip.svg?v=4" alt="tulip-typer — a typing game where every word you get right grows a flower." width="100%">
       </a>
     </td>
   </tr>
