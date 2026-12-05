@@ -14,13 +14,13 @@
 
   <!-- name plate -->
   <g font-family="Lexend, Verdana, 'DejaVu Sans', sans-serif">
-    <rect x="64" y="58" width="300" height="42" rx="21" fill="#FEFEFE" stroke="#161616" stroke-width="2"/>
+    <rect x="64" y="58" width="330" height="42" rx="21" fill="#FEFEFE" stroke="#161616" stroke-width="2"/>
     <circle cx="90" cy="79" r="5" fill="#D12A22"/>
     <text x="106" y="85" font-size="14" font-weight="600" letter-spacing="2.4" fill="#161616">AVDHESH KUMAR SHARMA</text>
   </g>
 
   <text x="60" y="268" font-family="Caprasimo, 'Cooper Black', Georgia, 'Times New Roman', serif" font-size="152" font-weight="700" letter-spacing="-5" fill="#161616">Fake Pika<tspan fill="#D12A22">.</tspan></text>
-  <rect x="66" y="292" width="676" height="12" fill="url(#dotline)"/>
+  <rect x="66" y="292" width="756" height="12" fill="url(#dotline)"/>
 
   <g font-family="Lexend, Verdana, 'DejaVu Sans', sans-serif" font-size="20" fill="#161616">
     <text x="66" y="352">AI software developer · cybersecurity VAPT · reverse engineering.</text>
