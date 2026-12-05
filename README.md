@@ -16,6 +16,13 @@
     </td>
   </tr>
   <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Avdh512/kiseki">
+        <img src="assets/card-kiseki.svg?v=2" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/NAAC-NeuroFont">
         <img src="assets/card-neurofont.svg?v=2" alt="NAAC-NeuroFont — type homework once, export it as a handwritten A4 page. TypeScript, Canvas, PDF." width="100%">
@@ -24,13 +31,6 @@
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/tulip-typer">
         <img src="assets/card-tulip.svg?v=2" alt="tulip-typer — a typing game where every word you get right grows a flower." width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/Avdh512/kiseki">
-        <img src="assets/card-kiseki.svg?v=2" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
       </a>
     </td>
   </tr>
