@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=4" alt="Avdhesh — I build small, careful software: a sketchbook you can draw in, paper games, a handwriting machine, and a garden that grows." width="100%">
+  <img src="assets/hero.svg?v=5" alt="Fake Pika — Avdhesh Kumar Sharma. AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, and a garden that grows." width="100%">
 </div>
 
 <table cellpadding="6" cellspacing="0">
