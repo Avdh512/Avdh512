@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=6" alt="Fake Pika — Avdhesh Kumar Sharma. AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, and a garden that grows." width="100%">
+  <img src="assets/hero.svg?v=7" alt="Fake Pika — Avdhesh Kumar Sharma. AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
 </div>
 
 <table cellpadding="6" cellspacing="0">
@@ -31,6 +31,13 @@
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/tulip-typer">
         <img src="assets/card-tulip.svg?v=4" alt="tulip-typer — a typing game where every word you get right grows a flower." width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Avdh512/drosophila">
+        <img src="assets/card-drosophila.svg?v=1" alt="drosophila — six playable experiments in a fruit-fly lab: a fly learns mathematics, four race four RL algorithms, one hunts in a kitchen, four climb a tower, five learn the ukulele, one learns to paint. Three.js, Canvas, reinforcement learning, real MaleCNS connectome data." width="100%">
       </a>
     </td>
   </tr>

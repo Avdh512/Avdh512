@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1072 300" width="1072" height="300" role="img" aria-labelledby="drosTitle">
+  <title id="drosTitle">drosophila — six playable experiments in a fruit-fly lab, built on real MaleCNS connectome data. Three.js, Canvas, reinforcement learning.</title>
+  <defs>
+    <pattern id="dgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#D8C6A8" opacity=".55"/>
+    </pattern>
+    <clipPath id="dclip">
+      <rect x="620" y="1.5" width="450" height="297" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="1069" height="297" rx="18" fill="#F3E8D2" stroke="#161616" stroke-width="3"/>
+  <rect x="620" y="1.5" width="450" height="297" fill="url(#dgrid)" opacity=".7" clip-path="url(#dclip)"/>
+
+  <text x="40" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#B8352A">06</text>
+  <text x="88" y="60" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#6F6A5E">FRUIT-FLY LAB</text>
+
+  <text x="36" y="148" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="62" font-weight="700" letter-spacing="0" fill="#17233D">drosophila<tspan fill="#B8352A">.</tspan></text>
+
+  <text x="40" y="190" font-family="Lexend, Verdana, sans-serif" font-size="19" fill="#3B3A36">Six experiments. One lab. Real connectome data.</text>
+
+  <g font-family="Lexend, Verdana, sans-serif" font-size="12" font-weight="600" fill="#17233D">
+    <rect x="40" y="210" width="84" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
+    <text x="82" y="228" text-anchor="middle">Three.js</text>
+    <rect x="132" y="210" width="76" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
+    <text x="170" y="228" text-anchor="middle">Canvas</text>
+    <rect x="216" y="210" width="50" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
+    <text x="241" y="228" text-anchor="middle">RL</text>
+    <rect x="274" y="210" width="96" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
+    <text x="322" y="228" text-anchor="middle">MaleCNS</text>
+  </g>
+
+  <text x="40" y="274" font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#B8352A">ENTER THE LAB →</text>
+
+  <!-- learning curve -->
+  <g stroke="#17233D" stroke-width="1.5" opacity=".24">
+    <line x1="660" y1="262" x2="1030" y2="262"/>
+    <line x1="660" y1="262" x2="660" y2="88"/>
+  </g>
+  <g stroke="#17233D" stroke-width="1" opacity=".14">
+    <line x1="660" y1="218" x2="1030" y2="218" stroke-dasharray="2 6"/>
+    <line x1="660" y1="174" x2="1030" y2="174" stroke-dasharray="2 6"/>
+    <line x1="660" y1="130" x2="1030" y2="130" stroke-dasharray="2 6"/>
+  </g>
+
+  <path d="M 670 252 C 700 250 714 231 740 227 C 766 223 780 237 800 215 C 822 192 838 199 856 179 C 878 155 900 161 921 143 C 945 122 972 119 999 104"
+        fill="none" stroke="#B8352A" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#F3E8D2" stroke="#B8352A" stroke-width="2">
+    <circle cx="740" cy="227" r="3.2"/>
+    <circle cx="800" cy="215" r="3.2"/>
+    <circle cx="856" cy="179" r="3.2"/>
+    <circle cx="921" cy="143" r="3.2"/>
+  </g>
+  <polygon points="999,104 986,108 993,116" fill="#B8352A"/>
+
+  <text x="1028" y="54" text-anchor="end" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#7A7568">MALECNS v1.0</text>
+  <text x="1028" y="73" text-anchor="end" font-family="DM Mono, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#17233D">166,606 REAL NEURONS</text>
+
+  <!-- the fly -->
+  <g transform="translate(886 140) rotate(-8) scale(1.15)">
+    <!-- legs -->
+    <g fill="none" stroke="#17233D" stroke-width="2.2" stroke-linecap="round">
+      <path d="M -30 10 C -44 24 -56 26 -66 34"/>
+      <path d="M -18 16 C -30 34 -40 38 -50 48"/>
+      <path d="M -4 18 C -12 38 -18 44 -24 58"/>
+      <path d="M 8 18 C 4 38 2 46 0 60"/>
+      <path d="M 28 12 C 34 30 42 36 50 48"/>
+      <path d="M 40 4 C 52 18 62 20 74 28"/>
+    </g>
+
+    <!-- wings -->
+    <path d="M 12 -14 C -10 -58 -58 -68 -80 -50 C -68 -27 -30 -6 12 -14 Z" fill="#E7EEF8" stroke="#17233D" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 8 -10 C -8 -48 -40 -58 -58 -46 C -45 -27 -20 -5 8 -10 Z" fill="#F1F5FB" stroke="#17233D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g fill="none" stroke="#9AA9C0" stroke-width="1.2" stroke-linecap="round">
+      <path d="M 4 -12 C -18 -34 -44 -48 -72 -48"/>
+      <path d="M 2 -11 C -22 -24 -46 -32 -74 -34"/>
+      <path d="M 0 -11 C -20 -14 -42 -16 -66 -18"/>
+      <path d="M 6 -11 C -10 -34 -32 -46 -52 -44"/>
+    </g>
+
+    <!-- abdomen -->
+    <ellipse cx="-26" cy="8" rx="41" ry="24" transform="rotate(-12 -26 8)" fill="#C9955C" stroke="#17233D" stroke-width="2.5"/>
+    <g fill="none" stroke="#8F6234" stroke-width="3" stroke-linecap="round" opacity=".72">
+      <path d="M -52 0 C -55 14 -50 24 -43 31"/>
+      <path d="M -38 2 C -41 16 -36 26 -29 32"/>
+      <path d="M -24 4 C -26 18 -22 27 -16 32"/>
+    </g>
+
+    <!-- thorax -->
+    <ellipse cx="16" cy="-2" rx="23" ry="21" fill="#B77B3C" stroke="#17233D" stroke-width="2.5"/>
+    <g stroke="#17233D" stroke-width="1.7" stroke-linecap="round">
+      <path d="M 6 -21 l -4 -8"/>
+      <path d="M 16 -23 l 0 -9"/>
+      <path d="M 26 -20 l 5 -8"/>
+      <path d="M -2 -14 l -8 -5"/>
+    </g>
+
+    <!-- halteres -->
+    <path d="M 8 8 C 4 15 0 17 -4 17" fill="none" stroke="#17233D" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-5" cy="17" r="2.6" fill="#17233D"/>
+
+    <!-- head and compound eyes -->
+    <circle cx="45" cy="-8" r="15" fill="#A66A34" stroke="#17233D" stroke-width="2.5"/>
+    <ellipse cx="53" cy="-14" rx="12" ry="13.5" transform="rotate(12 53 -14)" fill="#B8352A" stroke="#17233D" stroke-width="2.2"/>
+    <ellipse cx="39" cy="-18" rx="8" ry="10" transform="rotate(-8 39 -18)" fill="#96281F" stroke="#17233D" stroke-width="2"/>
+    <circle cx="57" cy="-19" r="3.4" fill="#FEFEFE" opacity=".9"/>
+    <circle cx="43" cy="-23" r="2" fill="#FEFEFE" opacity=".65"/>
+    <g fill="none" stroke="#17233D" stroke-width="1.8" stroke-linecap="round">
+      <path d="M 53 -25 C 58 -33 63 -34 68 -30"/>
+      <path d="M 45 -28 C 47 -37 51 -40 56 -38"/>
+    </g>
+    <circle cx="69" cy="-30" r="2.2" fill="#17233D"/>
+    <circle cx="57" cy="-38" r="2" fill="#17233D"/>
+  </g>
+
+  <!-- six experiments -->
+  <g>
+    <rect x="676" y="276" width="14" height="14" rx="2" fill="#B8352A"/>
+    <rect x="698" y="276" width="14" height="14" rx="2" fill="#C2934A"/>
+    <rect x="720" y="276" width="14" height="14" rx="2" fill="#17233D"/>
+    <rect x="742" y="276" width="14" height="14" rx="2" fill="#6F9FE0"/>
+    <rect x="764" y="276" width="14" height="14" rx="2" fill="#2D8A3E"/>
+    <rect x="786" y="276" width="14" height="14" rx="2" fill="#C08A00"/>
+    <text x="812" y="287" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#7A7568">SIX EXPERIMENTS</text>
+  </g>
+</svg>
