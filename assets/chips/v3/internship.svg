@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141 44" width="141" height="44" role="img" aria-labelledby="chipInternship">
   <title id="chipInternship">internship work</title>
-  <rect x="1" y="1" width="132" height="42" rx="21" fill="#F3E8D2" stroke="#161616" stroke-width="2"/>
+  <rect x="1" y="1" width="132" height="42" rx="21" fill="#E8D6B8" stroke="#161616" stroke-width="2"/>
   <g transform="translate(13.5 11)">
-    <rect x="1.5" y="6" width="17" height="11" rx="2" fill="#FFF8DB" stroke="#161616" stroke-width="1.6"/>
+    <rect x="1.5" y="6" width="17" height="11" rx="2" fill="#FBF0DC" stroke="#161616" stroke-width="1.6"/>
     <path d="M7 6 V4.5 a2 2 0 0 1 2 -2 h2 a2 2 0 0 1 2 2 V6" fill="none" stroke="#161616" stroke-width="1.6"/>
     <path d="M1.5 10.5 h17" stroke="#161616" stroke-width="1.2"/>
     <rect x="8.5" y="9.5" width="3" height="2.4" rx="0.8" fill="#FBEA5A" stroke="#161616" stroke-width="1"/>
