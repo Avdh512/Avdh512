@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1072 300" width="1072" height="300" role="img" aria-labelledby="drosTitle">
-  <title id="drosTitle">drosophila — six playable experiments in a fruit-fly lab, built on real MaleCNS connectome data. Three.js, Canvas, reinforcement learning.</title>
+  <title id="drosTitle">drosophila — eight playable experiments in a fruit-fly lab, built on real MaleCNS connectome data. Three.js, Canvas, reinforcement learning.</title>
   <defs>
     <pattern id="dgrid" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#D8C6A8" opacity=".55"/>
@@ -17,7 +17,7 @@
 
   <text x="36" y="148" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="62" font-weight="700" letter-spacing="0" fill="#17233D">drosophila<tspan fill="#B8352A">.</tspan></text>
 
-  <text x="40" y="190" font-family="Lexend, Verdana, sans-serif" font-size="19" fill="#3B3A36">Six experiments. One lab. Real connectome data.</text>
+  <text x="40" y="190" font-family="Lexend, Verdana, sans-serif" font-size="19" fill="#3B3A36">Eight experiments. One lab. Real connectome data.</text>
 
   <g font-family="Lexend, Verdana, sans-serif" font-size="12" font-weight="600" fill="#17233D">
     <rect x="40" y="210" width="84" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
@@ -113,7 +113,7 @@
     <circle cx="57" cy="-38" r="2" fill="#17233D"/>
   </g>
 
-  <!-- six experiments -->
+  <!-- eight experiments -->
   <g>
     <rect x="676" y="276" width="14" height="14" rx="2" fill="#B8352A"/>
     <rect x="698" y="276" width="14" height="14" rx="2" fill="#C2934A"/>
@@ -121,6 +121,8 @@
     <rect x="742" y="276" width="14" height="14" rx="2" fill="#6F9FE0"/>
     <rect x="764" y="276" width="14" height="14" rx="2" fill="#2D8A3E"/>
     <rect x="786" y="276" width="14" height="14" rx="2" fill="#C08A00"/>
-    <text x="812" y="287" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#7A7568">SIX EXPERIMENTS</text>
+    <rect x="808" y="276" width="14" height="14" rx="2" fill="#E4574C"/>
+    <rect x="830" y="276" width="14" height="14" rx="2" fill="#8A5A2B"/>
+    <text x="856" y="287" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#7A7568">EIGHT EXPERIMENTS</text>
   </g>
 </svg>

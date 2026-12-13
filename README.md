@@ -18,7 +18,7 @@
   <tr>
     <td colspan="2" align="center" valign="top">
       <a href="https://github.com/Avdh512/drosophila">
-        <img src="assets/card-drosophila-v2.svg" alt="drosophila — six playable experiments in a fruit-fly lab: a fly learns mathematics, four race four RL algorithms, one hunts in a kitchen, four climb a tower, five learn the ukulele, one learns to paint. Three.js, Canvas, reinforcement learning, real MaleCNS connectome data." width="100%">
+        <img src="assets/card-drosophila-v3.svg" alt="drosophila — eight playable experiments in a fruit-fly lab: a fly learns mathematics, four race four RL algorithms, one hunts in a kitchen, four climb a tower, five learn the ukulele, one learns to paint, a colony farms and builds, twelve play football. Three.js, Canvas, reinforcement learning, real MaleCNS connectome data." width="100%">
       </a>
     </td>
   </tr>
@@ -34,18 +34,17 @@
 <br>
 
 <p align="center">
-  <sub>
-    Smaller projects ·
-    <a href="https://github.com/Avdh512/challenges">challenges</a> ·
-    <a href="https://github.com/Avdh512/NAAC-NeuroFont">NAAC-NeuroFont</a> ·
-    <a href="https://github.com/Avdh512/tulip-typer">tulip-typer</a>
-    <br>
-    The archive ·
-    <a href="https://github.com/Avdh512/notes-and-resources">notes &amp; resources</a> ·
-    <a href="https://github.com/Avdh512/internship-projects">internship work</a> ·
-    <a href="https://github.com/Avdh512/dsa-practice">DSA practice</a> ·
-    <a href="https://github.com/Avdh512/ml-projects">ML projects</a>
-  </sub>
+  <img src="assets/chip-label-smaller.svg" alt="Smaller projects" height="44">
+  <a href="https://github.com/Avdh512/challenges"><img src="assets/chip-challenges.svg" alt="challenges" height="44"></a>
+  <a href="https://github.com/Avdh512/NAAC-NeuroFont"><img src="assets/chip-neurofont.svg" alt="NAAC-NeuroFont" height="44"></a>
+  <a href="https://github.com/Avdh512/tulip-typer"><img src="assets/chip-tulip.svg" alt="tulip-typer" height="44"></a>
+</p>
+<p align="center">
+  <img src="assets/chip-label-archive.svg" alt="The archive" height="44">
+  <a href="https://github.com/Avdh512/notes-and-resources"><img src="assets/chip-notes.svg" alt="notes &amp; resources" height="44"></a>
+  <a href="https://github.com/Avdh512/internship-projects"><img src="assets/chip-internship.svg" alt="internship work" height="44"></a>
+  <a href="https://github.com/Avdh512/dsa-practice"><img src="assets/chip-dsa.svg" alt="DSA practice" height="44"></a>
+  <a href="https://github.com/Avdh512/ml-projects"><img src="assets/chip-ml.svg" alt="ML projects" height="44"></a>
 </p>
 
 <br>
