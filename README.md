@@ -41,14 +41,13 @@
       </a>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/Avdh512/tulip-typer">
-        <img src="assets/card-tulip-v2.svg" alt="tulip-typer — a typing game where every word you get right grows a flower." width="50%">
-      </a>
-    </td>
-  </tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/Avdh512/tulip-typer">
+    <img src="assets/card-tulip-v2.svg" alt="tulip-typer — a typing game where every word you get right grows a flower." width="50%">
+  </a>
+</p>
 
 <br>
 
