@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img" aria-labelledby="oneNeuronTitle">
+  <title id="oneNeuronTitle">one-neuron — a fake god with a miracle budget. Six villagers, one neuron each. Godot, GDScript, neural networks.</title>
+  <rect x="1.5" y="1.5" width="517" height="337" rx="18" fill="#161616" stroke="#161616" stroke-width="3"/>
+  <text x="28" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#FBEA5A">01</text>
+  <text x="80" y="64" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#B9B3A4">NEURAL VILLAGE</text>
+
+  <!-- the one neuron -->
+  <g fill="none" stroke="#FBEA5A" stroke-width="2.4" stroke-linecap="round">
+    <path d="M414 78 C 406 62 394 56 386 42"/>
+    <path d="M420 76 C 426 60 436 54 442 40"/>
+    <path d="M402 86 C 388 82 380 72 368 72"/>
+    <path d="M438 86 C 452 82 460 72 472 72"/>
+    <path d="M406 104 C 396 116 386 120 380 130"/>
+    <path d="M424 108 C 432 120 442 126 450 134"/>
+  </g>
+  <path d="M436 96 C 454 100 464 110 486 112" fill="none" stroke="#FBEA5A" stroke-width="2.4" stroke-linecap="round"/>
+  <g fill="none" stroke="#FBEA5A" stroke-width="2.2" stroke-linecap="round" opacity=".7">
+    <path d="M486 112 L 497 105"/>
+    <path d="M486 112 L 497 118"/>
+    <path d="M486 112 L 492 124"/>
+  </g>
+  <circle cx="420" cy="92" r="16" fill="#FBEA5A"/>
+  <circle cx="420" cy="92" r="6.5" fill="#161616"/>
+  <circle cx="415" cy="87" r="2.4" fill="#FEFEFE" opacity=".85"/>
+
+  <!-- six villagers -->
+  <g stroke="#EDE7D7" stroke-width="1.7" stroke-linecap="round" fill="none">
+    <circle cx="382" cy="152" r="4" fill="#EDE7D7"/>
+    <path d="M382 157 L382 168 M382 168 L378 175 M382 168 L386 175"/>
+    <circle cx="402" cy="152" r="4" fill="#EDE7D7"/>
+    <path d="M402 157 L402 168 M402 168 L398 175 M402 168 L406 175"/>
+  </g>
+  <g>
+    <circle cx="422" cy="152" r="4.4" fill="#E4574C"/>
+    <g stroke="#E4574C" stroke-width="1.9" stroke-linecap="round" fill="none">
+      <path d="M422 158 L422 169 M422 169 L417 176 M422 169 L427 176"/>
+    </g>
+  </g>
+  <g stroke="#EDE7D7" stroke-width="1.7" stroke-linecap="round" fill="none">
+    <circle cx="442" cy="152" r="4" fill="#EDE7D7"/>
+    <path d="M442 157 L442 168 M442 168 L438 175 M442 168 L446 175"/>
+    <circle cx="462" cy="152" r="4" fill="#EDE7D7"/>
+    <path d="M462 157 L462 168 M462 168 L458 175 M462 168 L466 175"/>
+    <circle cx="482" cy="152" r="4" fill="#EDE7D7"/>
+    <path d="M482 157 L482 168 M482 168 L478 175 M482 168 L486 175"/>
+  </g>
+
+  <text x="492" y="204" text-anchor="end" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.2" fill="#8C8578">SIX VILLAGERS, ONE NEURON EACH</text>
+
+  <text x="28" y="122" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="34" font-weight="700" letter-spacing="-0.5" fill="#FBF3DC">one-neuron</text>
+  <g font-family="Lexend, Verdana, sans-serif" font-size="17" fill="#DCD6C6">
+    <text x="28" y="160">A fake god with a miracle budget.</text>
+    <text x="28" y="184">Six villagers, one neuron each.</text>
+  </g>
+
+  <g font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="600" fill="#EDE7D7">
+    <rect x="28" y="212" width="66" height="30" rx="15" fill="none" stroke="#6F6A5E" stroke-width="1.6"/>
+    <text x="61" y="232" text-anchor="middle">Godot</text>
+    <rect x="102" y="212" width="86" height="30" rx="15" fill="none" stroke="#6F6A5E" stroke-width="1.6"/>
+    <text x="145" y="232" text-anchor="middle">GDScript</text>
+    <rect x="196" y="212" width="70" height="30" rx="15" fill="none" stroke="#6F6A5E" stroke-width="1.6"/>
+    <text x="231" y="232" text-anchor="middle">Neural</text>
+  </g>
+
+  <line x1="28" y1="272" x2="492" y2="272" stroke="#F5E9C9" stroke-width="1.5" stroke-dasharray="2 6" opacity=".28"/>
+  <text x="492" y="308" text-anchor="end" font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#FBEA5A">MEET THE VILLAGERS &#8594;</text>
+</svg>

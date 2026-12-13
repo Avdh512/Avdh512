@@ -12,7 +12,7 @@
   <rect x="1.5" y="1.5" width="1069" height="297" rx="18" fill="#F3E8D2" stroke="#161616" stroke-width="3"/>
   <rect x="620" y="1.5" width="450" height="297" fill="url(#dgrid)" opacity=".7" clip-path="url(#dclip)"/>
 
-  <text x="40" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#B8352A">06</text>
+  <text x="40" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#B8352A">03</text>
   <text x="88" y="60" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#6F6A5E">FRUIT-FLY LAB</text>
 
   <text x="36" y="148" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="62" font-weight="700" letter-spacing="0" fill="#17233D">drosophila<tspan fill="#B8352A">.</tspan></text>

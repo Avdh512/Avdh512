@@ -1,47 +1,68 @@
 <div align="center">
-  <img src="assets/hero.svg?v=7" alt="Fake Pika — Avdhesh Kumar Sharma. AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
+  <img src="assets/hero.svg?v=9" alt="Fake Pika — Avdhesh Kumar Sharma. Researcher, AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
 </div>
 
 <table cellpadding="6" cellspacing="0">
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Avdh512/PikaSketchbook">
-        <img src="assets/card-pika.svg?v=4" alt="PikaSketchbook — a private sketchbook with a public reading room. React, Flask, SQLite." width="100%">
+      <a href="https://github.com/Avdh512/one-neuron">
+        <img src="assets/card-one-neuron.svg?v=1" alt="one-neuron — a fake god with a miracle budget. Six villagers, one neuron each. Godot, GDScript, neural networks." width="100%">
       </a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Avdh512/games">
-        <img src="assets/card-games.svg?v=4" alt="games — two small games: Furious Feathers, a paper slingshot, and Good Boy, a dog in France in 1914." width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/Avdh512/kiseki">
-        <img src="assets/card-kiseki.svg?v=4" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Avdh512/NAAC-NeuroFont">
-        <img src="assets/card-neurofont.svg?v=4" alt="NAAC-NeuroFont — type homework once, export it as a handwritten A4 page. TypeScript, Canvas, PDF." width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Avdh512/tulip-typer">
-        <img src="assets/card-tulip.svg?v=4" alt="tulip-typer — a typing game where every word you get right grows a flower." width="100%">
+      <a href="https://github.com/Avdh512/challenges">
+        <img src="assets/card-challenges.svg?v=2" alt="challenges — hackathons, CTFs and Kaggle entries: code, plan, score. First up, a PTCG AI battle. Python." width="100%">
       </a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
       <a href="https://github.com/Avdh512/drosophila">
-        <img src="assets/card-drosophila.svg?v=1" alt="drosophila — six playable experiments in a fruit-fly lab: a fly learns mathematics, four race four RL algorithms, one hunts in a kitchen, four climb a tower, five learn the ukulele, one learns to paint. Three.js, Canvas, reinforcement learning, real MaleCNS connectome data." width="100%">
+        <img src="assets/card-drosophila.svg?v=2" alt="drosophila — six playable experiments in a fruit-fly lab: a fly learns mathematics, four race four RL algorithms, one hunts in a kitchen, four climb a tower, five learn the ukulele, one learns to paint. Three.js, Canvas, reinforcement learning, real MaleCNS connectome data." width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Avdh512/games">
+        <img src="assets/card-games.svg?v=6" alt="games — two small games: Furious Feathers, a paper slingshot, and Good Boy, a dog in France in 1914." width="100%">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Avdh512/NAAC-NeuroFont">
+        <img src="assets/card-neurofont.svg?v=6" alt="NAAC-NeuroFont — type homework once, export it as a handwritten A4 page. TypeScript, Canvas, PDF." width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Avdh512/kiseki">
+        <img src="assets/card-kiseki.svg?v=6" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Avdh512/tulip-typer">
+        <img src="assets/card-tulip.svg?v=6" alt="tulip-typer — a typing game where every word you get right grows a flower." width="50%">
       </a>
     </td>
   </tr>
 </table>
+
+<br>
+
+<p align="center">
+  <sub>
+    Also in the attic ·
+    <a href="https://github.com/Avdh512/notes-and-resources">notes &amp; resources</a> ·
+    <a href="https://github.com/Avdh512/internship-projects">internship work</a> ·
+    <a href="https://github.com/Avdh512/dsa-practice">DSA practice</a> ·
+    <a href="https://github.com/Avdh512/ml-projects">ML projects</a> ·
+    <a href="https://github.com/Avdh512/furious-feathers">furious-feathers</a> ·
+    <a href="https://github.com/Avdh512/good-boy">good-boy</a>
+  </sub>
+</p>
 
 <br>
 
