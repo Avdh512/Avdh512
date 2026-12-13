@@ -39,16 +39,16 @@
 <br>
 
 <p align="center">
-  <img src="assets/chips/label-extras.svg" alt="Extra projects" height="44">
-  <a href="https://github.com/Avdh512/challenges"><img src="assets/chips/challenges.svg" alt="challenges" height="44"></a>
-  <a href="https://github.com/Avdh512/NAAC-NeuroFont"><img src="assets/chips/neurofont.svg" alt="NAAC-NeuroFont" height="44"></a>
+  <img src="assets/chips/v2/label-extras.svg" alt="Extra projects" height="44">
+  <a href="https://github.com/Avdh512/challenges"><img src="assets/chips/v2/challenges.svg" alt="challenges" height="44"></a>
+  <a href="https://github.com/Avdh512/NAAC-NeuroFont"><img src="assets/chips/v2/neurofont.svg" alt="NAAC-NeuroFont" height="44"></a>
 </p>
 <p align="center">
-  <img src="assets/chips/label-archive.svg" alt="The archive" height="44">
-  <a href="https://github.com/Avdh512/notes-and-resources"><img src="assets/chips/notes.svg" alt="notes &amp; resources" height="44"></a>
-  <a href="https://github.com/Avdh512/internship-projects"><img src="assets/chips/internship.svg" alt="internship work" height="44"></a>
-  <a href="https://github.com/Avdh512/dsa-practice"><img src="assets/chips/dsa.svg" alt="DSA practice" height="44"></a>
-  <a href="https://github.com/Avdh512/ml-projects"><img src="assets/chips/ml.svg" alt="ML projects" height="44"></a>
+  <img src="assets/chips/v2/label-archive.svg" alt="The archive" height="44">
+  <a href="https://github.com/Avdh512/notes-and-resources"><img src="assets/chips/v2/notes.svg" alt="notes &amp; resources" height="44"></a>
+  <a href="https://github.com/Avdh512/internship-projects"><img src="assets/chips/v2/internship.svg" alt="internship work" height="44"></a>
+  <a href="https://github.com/Avdh512/dsa-practice"><img src="assets/chips/v2/dsa.svg" alt="DSA practice" height="44"></a>
+  <a href="https://github.com/Avdh512/ml-projects"><img src="assets/chips/v2/ml.svg" alt="ML projects" height="44"></a>
 </p>
 
 <br>
