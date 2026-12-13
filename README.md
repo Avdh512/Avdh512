@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-v2.svg" alt="Fake Pika — Avdhesh Kumar Sharma. Researcher, AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
+  <img src="assets/hero-v3.svg" alt="Fake Pika — Avdhesh Kumar Sharma. Researcher, AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
 </div>
 
 <table cellpadding="6" cellspacing="0">
@@ -43,12 +43,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/Avdh512/tulip-typer">
-    <img src="assets/card-tulip-v2.svg" alt="tulip-typer — a typing game where every word you get right grows a flower." width="50%">
-  </a>
-</p>
-
 <br>
 
 <p align="center">
@@ -58,6 +52,7 @@
     <a href="https://github.com/Avdh512/internship-projects">internship work</a> ·
     <a href="https://github.com/Avdh512/dsa-practice">DSA practice</a> ·
     <a href="https://github.com/Avdh512/ml-projects">ML projects</a> ·
+    <a href="https://github.com/Avdh512/tulip-typer">tulip-typer</a> ·
     <a href="https://github.com/Avdh512/furious-feathers">furious-feathers</a> ·
     <a href="https://github.com/Avdh512/good-boy">good-boy</a>
   </sub>
