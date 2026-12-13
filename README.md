@@ -53,6 +53,63 @@
 
 <br>
 
+<!-- badge wall -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Avdh512&amp;style=for-the-badge&amp;color=B8352A&amp;label=PROFILE+VIEWS" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/Avdh512?style=for-the-badge&amp;color=17233D&amp;labelColor=161616" alt="Followers">
+  <img src="https://img.shields.io/github/stars/Avdh512?style=for-the-badge&amp;color=B8352A&amp;labelColor=161616&amp;label=STARS" alt="Stars">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=161616" alt="JavaScript">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&amp;logo=csharp&amp;logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=161616" alt="React">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Three.js-161616?style=for-the-badge&amp;logo=three.js&amp;logoColor=white" alt="Three.js">
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-161616?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/Flask-161616?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Unity-161616?style=for-the-badge&amp;logo=unity&amp;logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white" alt="Godot">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=161616" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&amp;logo=vitest&amp;logoColor=white" alt="Vitest">
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&amp;logo=eslint&amp;logoColor=white" alt="ESLint">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+</p>
+
+<br>
+
+<table cellpadding="6" cellspacing="0">
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api?username=Avdh512&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=B8352A&amp;icon_color=FBEA5A&amp;text_color=E8E3D6&amp;include_all_commits=true" alt="GitHub stats" height="170">
+    </td>
+    <td align="center" valign="top">
+      <img src="https://streak-stats.demolab.com?user=Avdh512&amp;hide_border=true&amp;background=00000000&amp;ring=B8352A&amp;fire=FBEA5A&amp;currStreakLabel=FBEA5A&amp;sideLabels=E8E3D6&amp;dates=8C8578&amp;currStreakNum=E8E3D6&amp;sideNums=E8E3D6" alt="Commit streak" height="170">
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avdh512&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=B8352A&amp;text_color=E8E3D6&amp;langs_count=8" alt="Top languages" height="160">
+</p>
+
+<br>
+
 <div align="center">
   <img src="assets/snake-strip.svg" alt="The snake eats the graph — one square per commit. It is not sorry." width="100%">
 </div>
