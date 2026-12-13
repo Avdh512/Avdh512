@@ -93,10 +93,10 @@
 
 <br>
 
-<table cellpadding="6" cellspacing="0">
+<table cellpadding="6" cellspacing="0" align="center">
   <tr>
     <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=Avdh512&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=B8352A&amp;icon_color=FBEA5A&amp;text_color=E8E3D6&amp;include_all_commits=true" alt="GitHub stats" height="170">
+      <img src="https://github-readme-stats.vercel.app/api?username=Avdh512&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=B8352A&amp;icon_color=FBEA5A&amp;text_color=E8E3D6" alt="GitHub stats" height="170">
     </td>
     <td align="center" valign="top">
       <img src="https://streak-stats.demolab.com?user=Avdh512&amp;hide_border=true&amp;background=00000000&amp;ring=B8352A&amp;fire=FBEA5A&amp;currStreakLabel=FBEA5A&amp;sideLabels=E8E3D6&amp;dates=8C8578&amp;currStreakNum=E8E3D6&amp;sideNums=E8E3D6" alt="Commit streak" height="170">
