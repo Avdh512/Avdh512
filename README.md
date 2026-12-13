@@ -45,10 +45,10 @@
 </p>
 <p align="center">
   <img src="assets/chips/v4/label-archive.svg" alt="The archive" height="44">
-  <a href="https://github.com/Avdh512/notes-and-resources"><img src="assets/chips/v4/notes.svg" alt="notes &amp; resources" height="44"></a>
-  <a href="https://github.com/Avdh512/internship-projects"><img src="assets/chips/v4/internship.svg" alt="internship work" height="44"></a>
-  <a href="https://github.com/Avdh512/dsa-practice"><img src="assets/chips/v4/dsa.svg" alt="DSA practice" height="44"></a>
-  <a href="https://github.com/Avdh512/ml-projects"><img src="assets/chips/v4/ml.svg" alt="ML projects" height="44"></a>
+  <a href="https://github.com/Avdh512/archive/tree/main/notes-and-resources"><img src="assets/chips/v4/notes.svg" alt="notes &amp; resources" height="44"></a>
+  <a href="https://github.com/Avdh512/archive/tree/main/internship-projects"><img src="assets/chips/v4/internship.svg" alt="internship work" height="44"></a>
+  <a href="https://github.com/Avdh512/archive/tree/main/dsa-practice"><img src="assets/chips/v4/dsa.svg" alt="DSA practice" height="44"></a>
+  <a href="https://github.com/Avdh512/archive/tree/main/ml-projects"><img src="assets/chips/v4/ml.svg" alt="ML projects" height="44"></a>
 </p>
 
 <br>
