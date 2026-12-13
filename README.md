@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-v4.svg" alt="Fake Pika — Avdhesh Kumar Sharma. Researcher, AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
+  <img src="assets/hero-v5.svg" alt="Fake Pika — Avdhesh Kumar Sharma. Researcher, AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
 </div>
 
 <table cellpadding="6" cellspacing="0">
@@ -23,9 +23,14 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/kiseki">
-        <img src="assets/card-kiseki-v3.svg" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
+        <img src="assets/card-kiseki-v4.svg" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Avdh512/tulip-typer">
+        <img src="assets/card-tulip-v3.svg" alt="tulip-typer — a typing game where every word you get right grows a flower." width="100%">
       </a>
     </td>
   </tr>
@@ -37,7 +42,6 @@
   <img src="assets/chips/label-extras.svg" alt="Extra projects" height="44">
   <a href="https://github.com/Avdh512/challenges"><img src="assets/chips/challenges.svg" alt="challenges" height="44"></a>
   <a href="https://github.com/Avdh512/NAAC-NeuroFont"><img src="assets/chips/neurofont.svg" alt="NAAC-NeuroFont" height="44"></a>
-  <a href="https://github.com/Avdh512/tulip-typer"><img src="assets/chips/tulip.svg" alt="tulip-typer" height="44"></a>
 </p>
 <p align="center">
   <img src="assets/chips/label-archive.svg" alt="The archive" height="44">
