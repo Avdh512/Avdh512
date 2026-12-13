@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-v3.svg" alt="Fake Pika — Avdhesh Kumar Sharma. Researcher, AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
+  <img src="assets/hero-v4.svg" alt="Fake Pika — Avdhesh Kumar Sharma. Researcher, AI software developer, cybersecurity VAPT, reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows." width="100%">
 </div>
 
 <table cellpadding="6" cellspacing="0">
@@ -10,8 +10,8 @@
       </a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Avdh512/challenges">
-        <img src="assets/card-challenges.svg" alt="challenges — hackathons, CTFs and Kaggle entries: code, plan, score. First up, a PTCG AI battle. Python." width="100%">
+      <a href="https://github.com/Avdh512/games">
+        <img src="assets/card-games-v3.svg" alt="games — two small games: Furious Feathers, a paper slingshot, and Good Boy, a dog in France in 1914." width="100%">
       </a>
     </td>
   </tr>
@@ -23,21 +23,9 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Avdh512/games">
-        <img src="assets/card-games-v2.svg" alt="games — two small games: Furious Feathers, a paper slingshot, and Good Boy, a dog in France in 1914." width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Avdh512/NAAC-NeuroFont">
-        <img src="assets/card-neurofont-v2.svg" alt="NAAC-NeuroFont — type homework once, export it as a handwritten A4 page. TypeScript, Canvas, PDF." width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
     <td colspan="2" align="center" valign="top">
       <a href="https://github.com/Avdh512/kiseki">
-        <img src="assets/card-kiseki-v2.svg" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
+        <img src="assets/card-kiseki-v3.svg" alt="KISEKI — a local-first image-to-line trace atelier. Drop in an image, watch a pen plot it live, export SVG, PNG or JSON." width="100%">
       </a>
     </td>
   </tr>
@@ -47,12 +35,16 @@
 
 <p align="center">
   <sub>
-    Also in the attic ·
+    Smaller projects ·
+    <a href="https://github.com/Avdh512/challenges">challenges</a> ·
+    <a href="https://github.com/Avdh512/NAAC-NeuroFont">NAAC-NeuroFont</a> ·
+    <a href="https://github.com/Avdh512/tulip-typer">tulip-typer</a>
+    <br>
+    The archive ·
     <a href="https://github.com/Avdh512/notes-and-resources">notes &amp; resources</a> ·
     <a href="https://github.com/Avdh512/internship-projects">internship work</a> ·
     <a href="https://github.com/Avdh512/dsa-practice">DSA practice</a> ·
-    <a href="https://github.com/Avdh512/ml-projects">ML projects</a> ·
-    <a href="https://github.com/Avdh512/tulip-typer">tulip-typer</a>
+    <a href="https://github.com/Avdh512/ml-projects">ML projects</a>
   </sub>
 </p>
 
