@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img" aria-labelledby="stoneholdTitle">
+  <title id="stoneholdTitle">STONEHOLD — a one-arena physics defense game: destructible voxels, Jolt Physics, Recast Navigation. Godot.</title>
+  <rect x="1.5" y="1.5" width="517" height="337" rx="18" fill="#EDE6DA" stroke="#161616" stroke-width="3"/>
+  <text x="28" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#8A5A2B">02</text>
+  <text x="80" y="64" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#7A7568">PHYSICS DEFENSE</text>
+
+  <!-- the wall, and the brick it lost -->
+  <ellipse cx="450" cy="142" rx="74" ry="6" fill="#C6B8A2" opacity=".55"/>
+  <g stroke="#161616" stroke-width="2" stroke-linejoin="round">
+    <rect x="392" y="64" width="34" height="22" rx="2" fill="#D8CBB4"/>
+    <rect x="428" y="64" width="34" height="22" rx="2" fill="#D8CBB4"/>
+    <rect x="464" y="64" width="34" height="22" rx="2" fill="#D8CBB4"/>
+    <rect x="392" y="88" width="34" height="22" rx="2" fill="#D8CBB4"/>
+    <rect x="428" y="88" width="34" height="22" rx="2" fill="#B5A78F"/>
+    <rect x="464" y="88" width="34" height="22" rx="2" fill="#D8CBB4"/>
+    <rect x="392" y="112" width="34" height="22" rx="2" fill="#D8CBB4"/>
+    <rect x="428" y="112" width="34" height="22" rx="2" fill="#D8CBB4"/>
+    <rect x="464" y="112" width="34" height="22" rx="2" fill="#D8CBB4"/>
+  </g>
+  <g fill="none" stroke="#EFE7D8" stroke-width="2">
+    <path d="M394 66 L424 66"/>
+    <path d="M430 66 L460 66"/>
+    <path d="M466 66 L496 66"/>
+    <path d="M394 90 L424 90"/>
+    <path d="M466 90 L496 90"/>
+    <path d="M394 114 L424 114"/>
+    <path d="M430 114 L460 114"/>
+    <path d="M466 114 L496 114"/>
+  </g>
+  <g fill="#8A5A2B" opacity=".5">
+    <circle cx="404" cy="76" r="1.3"/>
+    <circle cx="416" cy="82" r="1.1"/>
+    <circle cx="476" cy="78" r="1.2"/>
+    <circle cx="444" cy="122" r="1.3"/>
+    <circle cx="488" cy="126" r="1.1"/>
+  </g>
+
+  <!-- cracks -->
+  <g fill="none" stroke="#161616" stroke-width="1.5" stroke-linecap="round" opacity=".7">
+    <path d="M424 84 L418 78 L420 72"/>
+    <path d="M463 86 L458 92 L462 98"/>
+  </g>
+
+  <!-- the brick that left -->
+  <g transform="rotate(-16 490 46)">
+    <rect x="472" y="34" width="34" height="22" rx="2" fill="#D8CBB4" stroke="#161616" stroke-width="2"/>
+    <path d="M474 36 L504 36" fill="none" stroke="#EFE7D8" stroke-width="2"/>
+  </g>
+  <g stroke="#8A5A2B" stroke-width="2" stroke-linecap="round" opacity=".55">
+    <path d="M470 56 L452 66"/>
+    <path d="M478 62 L458 72"/>
+  </g>
+
+  <!-- incoming -->
+  <circle cx="372" cy="76" r="8" fill="#161616"/>
+  <g stroke="#161616" stroke-width="2" stroke-linecap="round" opacity=".45">
+    <path d="M346 72 L364 74"/>
+    <path d="M350 82 L365 79"/>
+  </g>
+
+  <text x="28" y="122" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="34" font-weight="700" letter-spacing="-0.5" fill="#161616">stonehold</text>
+  <g font-family="Lexend, Verdana, sans-serif" font-size="17" fill="#3B3A36">
+    <text x="28" y="160">One arena, destructible voxels, a</text>
+    <text x="28" y="184">physics engine with no manners.</text>
+  </g>
+
+  <g font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="600" fill="#161616">
+    <rect x="28" y="212" width="66" height="30" rx="15" fill="#FEFEFE" stroke="#161616" stroke-width="1.8"/>
+    <text x="61" y="232" text-anchor="middle">Godot</text>
+    <rect x="102" y="212" width="52" height="30" rx="15" fill="#FEFEFE" stroke="#161616" stroke-width="1.8"/>
+    <text x="128" y="232" text-anchor="middle">Jolt</text>
+    <rect x="162" y="212" width="62" height="30" rx="15" fill="#FEFEFE" stroke="#161616" stroke-width="1.8"/>
+    <text x="193" y="232" text-anchor="middle">Voxel</text>
+    <rect x="232" y="212" width="72" height="30" rx="15" fill="#FEFEFE" stroke="#161616" stroke-width="1.8"/>
+    <text x="268" y="232" text-anchor="middle">Recast</text>
+  </g>
+
+  <line x1="28" y1="272" x2="492" y2="272" stroke="#161616" stroke-width="1.5" stroke-dasharray="2 6" opacity=".35"/>
+  <text x="492" y="308" text-anchor="end" font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#8A5A2B">HOLD THE ARENA &#8594;</text>
+</svg>
