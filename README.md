@@ -34,17 +34,17 @@
 <br>
 
 <p align="center">
-  <img src="assets/chip-label-smaller.svg" alt="Smaller projects" height="44">
-  <a href="https://github.com/Avdh512/challenges"><img src="assets/chip-challenges.svg" alt="challenges" height="44"></a>
-  <a href="https://github.com/Avdh512/NAAC-NeuroFont"><img src="assets/chip-neurofont.svg" alt="NAAC-NeuroFont" height="44"></a>
-  <a href="https://github.com/Avdh512/tulip-typer"><img src="assets/chip-tulip.svg" alt="tulip-typer" height="44"></a>
+  <img src="assets/chips/label-extras.svg" alt="Extra projects" height="44">
+  <a href="https://github.com/Avdh512/challenges"><img src="assets/chips/challenges.svg" alt="challenges" height="44"></a>
+  <a href="https://github.com/Avdh512/NAAC-NeuroFont"><img src="assets/chips/neurofont.svg" alt="NAAC-NeuroFont" height="44"></a>
+  <a href="https://github.com/Avdh512/tulip-typer"><img src="assets/chips/tulip.svg" alt="tulip-typer" height="44"></a>
 </p>
 <p align="center">
-  <img src="assets/chip-label-archive.svg" alt="The archive" height="44">
-  <a href="https://github.com/Avdh512/notes-and-resources"><img src="assets/chip-notes.svg" alt="notes &amp; resources" height="44"></a>
-  <a href="https://github.com/Avdh512/internship-projects"><img src="assets/chip-internship.svg" alt="internship work" height="44"></a>
-  <a href="https://github.com/Avdh512/dsa-practice"><img src="assets/chip-dsa.svg" alt="DSA practice" height="44"></a>
-  <a href="https://github.com/Avdh512/ml-projects"><img src="assets/chip-ml.svg" alt="ML projects" height="44"></a>
+  <img src="assets/chips/label-archive.svg" alt="The archive" height="44">
+  <a href="https://github.com/Avdh512/notes-and-resources"><img src="assets/chips/notes.svg" alt="notes &amp; resources" height="44"></a>
+  <a href="https://github.com/Avdh512/internship-projects"><img src="assets/chips/internship.svg" alt="internship work" height="44"></a>
+  <a href="https://github.com/Avdh512/dsa-practice"><img src="assets/chips/dsa.svg" alt="DSA practice" height="44"></a>
+  <a href="https://github.com/Avdh512/ml-projects"><img src="assets/chips/ml.svg" alt="ML projects" height="44"></a>
 </p>
 
 <br>
