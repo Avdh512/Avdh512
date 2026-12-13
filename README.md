@@ -52,9 +52,7 @@
     <a href="https://github.com/Avdh512/internship-projects">internship work</a> ·
     <a href="https://github.com/Avdh512/dsa-practice">DSA practice</a> ·
     <a href="https://github.com/Avdh512/ml-projects">ML projects</a> ·
-    <a href="https://github.com/Avdh512/tulip-typer">tulip-typer</a> ·
-    <a href="https://github.com/Avdh512/furious-feathers">furious-feathers</a> ·
-    <a href="https://github.com/Avdh512/good-boy">good-boy</a>
+    <a href="https://github.com/Avdh512/tulip-typer">tulip-typer</a>
   </sub>
 </p>
 
