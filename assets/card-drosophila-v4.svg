@@ -1,36 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1072 300" width="1072" height="300" role="img" aria-labelledby="drosTitle">
-  <title id="drosTitle">drosophila — eight playable experiments in a fruit-fly lab, built on real MaleCNS connectome data. Three.js, Canvas, reinforcement learning.</title>
+  <title id="drosTitle">drosophila - eight playable experiments in a fruit-fly lab, built on real MaleCNS connectome data. Three.js, Canvas, reinforcement learning.</title>
   <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C3D2FF"/>
+      <stop offset="1" stop-color="#8FA9FF"/>
+    </linearGradient>
     <pattern id="dgrid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#D8C6A8" opacity=".55"/>
+      <circle cx="2" cy="2" r="1" fill="#17233D" opacity=".18"/>
     </pattern>
     <clipPath id="dclip">
       <rect x="620" y="1.5" width="450" height="297" rx="18"/>
     </clipPath>
   </defs>
 
-  <rect x="1.5" y="1.5" width="1069" height="297" rx="18" fill="#F3E8D2" stroke="#161616" stroke-width="3"/>
+  <rect x="1.5" y="1.5" width="1069" height="297" rx="18" fill="url(#dbg)" stroke="#161616" stroke-width="3"/>
   <rect x="620" y="1.5" width="450" height="297" fill="url(#dgrid)" opacity=".7" clip-path="url(#dclip)"/>
 
-  <text x="40" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#B8352A">03</text>
-  <text x="88" y="60" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#6F6A5E">FRUIT-FLY LAB</text>
+  <text x="40" y="66" font-family="Lexend, Verdana, sans-serif" font-size="22" font-weight="700" fill="#96281F">03</text>
+  <text x="88" y="60" font-family="Lexend, Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#3E4A6B">FRUIT-FLY LAB</text>
 
-  <text x="36" y="148" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="62" font-weight="700" letter-spacing="0" fill="#17233D">drosophila<tspan fill="#B8352A">.</tspan></text>
+  <text x="36" y="148" font-family="Caprasimo, 'Cooper Black', Georgia, serif" font-size="62" font-weight="700" letter-spacing="0" fill="#17233D">drosophila<tspan fill="#96281F">.</tspan></text>
 
-  <text x="40" y="190" font-family="Lexend, Verdana, sans-serif" font-size="19" fill="#3B3A36">Eight experiments. One lab. Real connectome data.</text>
+  <text x="40" y="190" font-family="Lexend, Verdana, sans-serif" font-size="19" fill="#26314A">Eight experiments. One lab. Real connectome data.</text>
 
   <g font-family="Lexend, Verdana, sans-serif" font-size="12" font-weight="600" fill="#17233D">
-    <rect x="40" y="210" width="84" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
+    <rect x="40" y="210" width="84" height="28" rx="14" fill="#FEFEFE" stroke="#161616" stroke-width="1.6"/>
     <text x="82" y="228" text-anchor="middle">Three.js</text>
-    <rect x="132" y="210" width="76" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
+    <rect x="132" y="210" width="76" height="28" rx="14" fill="#FEFEFE" stroke="#161616" stroke-width="1.6"/>
     <text x="170" y="228" text-anchor="middle">Canvas</text>
-    <rect x="216" y="210" width="50" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
+    <rect x="216" y="210" width="50" height="28" rx="14" fill="#FEFEFE" stroke="#161616" stroke-width="1.6"/>
     <text x="241" y="228" text-anchor="middle">RL</text>
-    <rect x="274" y="210" width="96" height="28" rx="14" fill="none" stroke="#8C7B62" stroke-width="1.6"/>
+    <rect x="274" y="210" width="96" height="28" rx="14" fill="#FEFEFE" stroke="#161616" stroke-width="1.6"/>
     <text x="322" y="228" text-anchor="middle">MaleCNS</text>
   </g>
 
-  <text x="40" y="274" font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#B8352A">ENTER THE LAB →</text>
+  <text x="40" y="274" font-family="Lexend, Verdana, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#96281F">ENTER THE LAB &#8594;</text>
 
   <!-- learning curve -->
   <g stroke="#17233D" stroke-width="1.5" opacity=".24">
@@ -44,16 +48,16 @@
   </g>
 
   <path d="M 670 252 C 700 250 714 231 740 227 C 766 223 780 237 800 215 C 822 192 838 199 856 179 C 878 155 900 161 921 143 C 945 122 972 119 999 104"
-        fill="none" stroke="#B8352A" stroke-width="3" stroke-linecap="round"/>
-  <g fill="#F3E8D2" stroke="#B8352A" stroke-width="2">
+        fill="none" stroke="#96281F" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#AFC2FF" stroke="#96281F" stroke-width="2">
     <circle cx="740" cy="227" r="3.2"/>
     <circle cx="800" cy="215" r="3.2"/>
     <circle cx="856" cy="179" r="3.2"/>
     <circle cx="921" cy="143" r="3.2"/>
   </g>
-  <polygon points="999,104 986,108 993,116" fill="#B8352A"/>
+  <polygon points="999,104 986,108 993,116" fill="#96281F"/>
 
-  <text x="1028" y="54" text-anchor="end" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#7A7568">MALECNS v1.0</text>
+  <text x="1028" y="54" text-anchor="end" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#3E4A6B">MALECNS v1.0</text>
   <text x="1028" y="73" text-anchor="end" font-family="DM Mono, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#17233D">166,606 REAL NEURONS</text>
 
   <!-- the fly -->
@@ -114,7 +118,7 @@
   </g>
 
   <!-- eight experiments -->
-  <g>
+  <g stroke="#161616" stroke-width="1">
     <rect x="676" y="276" width="14" height="14" rx="2" fill="#B8352A"/>
     <rect x="698" y="276" width="14" height="14" rx="2" fill="#C2934A"/>
     <rect x="720" y="276" width="14" height="14" rx="2" fill="#17233D"/>
@@ -123,6 +127,6 @@
     <rect x="786" y="276" width="14" height="14" rx="2" fill="#C08A00"/>
     <rect x="808" y="276" width="14" height="14" rx="2" fill="#E4574C"/>
     <rect x="830" y="276" width="14" height="14" rx="2" fill="#8A5A2B"/>
-    <text x="856" y="287" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#7A7568">EIGHT EXPERIMENTS</text>
   </g>
+  <text x="856" y="287" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#26314A">EIGHT EXPERIMENTS</text>
 </svg>
