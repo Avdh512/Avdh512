@@ -111,12 +111,6 @@
 <br>
 
 <div align="center">
-  <img src="assets/pixel-studio.svg" alt="The Pixel Studio — a little pixel-art room at night, drawn in the same yellow, red and navy as the rest of the page. A purple Fake Pika in a red-and-blue striped tie stands beside a desk whose monitor lists the five projects: one-neuron, drosophila, games, kiseki, tulip-typer. A tulip grows on the windowsill, fruit flies loop around the lamp, a clock ticks, and a small yellow snake sleeps on the rug." width="100%">
-</div>
-
-<br>
-
-<div align="center">
   <img src="assets/snake-strip.svg" alt="The snake eats the graph — one square per commit. It is not sorry." width="100%">
 </div>
 
