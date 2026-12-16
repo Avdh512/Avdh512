@@ -11,7 +11,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Avdh512/games">
-        <img src="assets/card-games-v4.svg" alt="games - four small games in one repository: Furious Feathers, a paper slingshot; Good Boy, a dog in France in 1914; AFTERMILES, a road game; and STONEHOLD, a crystal to hold." width="100%">
+        <img src="assets/card-games-v5.svg" alt="games - six small games in one repository: Furious Feathers, a paper slingshot; Good Boy, a dog in France in 1914; AFTERMILES, a road game; STONEHOLD, a crystal to hold; Mosslight, a tiny glow-garden; and Sheepdog, a herding tale." width="100%">
       </a>
     </td>
   </tr>
